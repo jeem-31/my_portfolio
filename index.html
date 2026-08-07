@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Justine Mark Gahi — Full-Stack Developer</title>
+  <meta name="description" content="Full-Stack Developer with 3+ years of experience building web and cross-platform mobile applications, cloud integrations, and workflow automation." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== Preloader ===== -->
+  <div id="preloader" aria-hidden="true">
+    <div class="loader-line"></div>
+    <div class="loader-initials">JG<span class="loader-dot">.</span></div>
+  </div>
+
+  <!-- ===== Custom cursor ===== -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ===== Navbar ===== -->
+  <header id="navbar">
+    <nav class="container nav-inner">
+      <a href="#home" class="logo">JG<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="hamburger" class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section id="home" class="hero">
+    <div class="hero-slider">
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1920&q=80')"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1920&q=80')"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1920&q=80')"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1920&q=80')"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1920&q=80')"></div>
+    </div>
+    <div class="hero-gradient"></div>
+    <canvas id="particles" aria-hidden="true"></canvas>
+
+    <div class="hero-content container">
+      <p class="hero-kicker hero-reveal">Hello, I'm</p>
+      <h1 class="hero-name hero-reveal">Justine Mark Gahi</h1>
+      <p class="hero-headline hero-reveal">Full-Stack Developer &nbsp;|&nbsp; Modern Web &amp; Mobile Apps &nbsp;|&nbsp; Cloud Architecture &amp; API Integration</p>
+      <h2 class="hero-typing hero-reveal"><span id="typed"></span><span class="caret"></span></h2>
+      <p class="hero-intro hero-reveal">Full-Stack Developer with 3+ years of experience building web and cross-platform mobile applications, cloud integrations, and workflow automation.</p>
+      <div class="hero-cta hero-reveal">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+      <span class="scroll-text">Scroll</span>
+    </a>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-photo-wrap reveal">
+          <div class="about-photo">
+            <div class="about-avatar">JG</div>
+            <div class="about-photo-ring"></div>
+          </div>
+          <div class="about-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Cavinti, Calabarzon, Philippines</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="section-kicker reveal">About Me</p>
+          <h2 class="section-title reveal">A developer who ships end-to-end.</h2>
+          <p class="about-bio reveal">Versatile Full-Stack Developer with 3+ years of hands-on experience designing, building, and deploying end-to-end web and cross-platform mobile applications. Skilled across the entire development lifecycle — combining intuitive, responsive user interfaces with robust backend architectures, RESTful APIs, and cloud infrastructure. Proven track record in automating workflows and integrating data processing tools including OCR and NLP.</p>
+
+          <ul class="skill-highlights">
+            <li class="reveal">
+              <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+              <div><strong>Full-Stack Web Development</strong><span>End-to-end product builds across the stack.</span></div>
+            </li>
+            <li class="reveal">
+              <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span>
+              <div><strong>Cross-Platform Mobile App Development</strong><span>Native-like performance, one codebase.</span></div>
+            </li>
+            <li class="reveal">
+              <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></span>
+              <div><strong>RESTful API &amp; Cloud Integration</strong><span>Scalable backends, third-party integrations.</span></div>
+            </li>
+            <li class="reveal">
+              <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></span>
+              <div><strong>Database Development &amp; Management</strong><span>Reliable, well-structured data systems.</span></div>
+            </li>
+            <li class="reveal">
+              <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg></span>
+              <div><strong>Workflow Automation (OCR / NLP)</strong><span>Data-processing pipelines that save time.</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stats reveal">
+        <div class="stat">
+          <span class="stat-num" data-count="3" data-suffix="+">0</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="15" data-suffix="+">0</span>
+          <span class="stat-label">Projects Completed</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="10" data-suffix="+">0</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="8" data-suffix="">0</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+      </div>
+
+      <div class="proficiency reveal">
+        <h3 class="proficiency-title">Core proficiency</h3>
+        <div class="bar-row">
+          <div class="bar-label"><span>Frontend Development</span><span class="bar-value">92%</span></div>
+          <div class="bar"><div class="bar-fill" data-width="92"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label"><span>Backend &amp; APIs</span><span class="bar-value">88%</span></div>
+          <div class="bar"><div class="bar-fill" data-width="88"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label"><span>Mobile Development</span><span class="bar-value">82%</span></div>
+          <div class="bar"><div class="bar-fill" data-width="82"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label"><span>Cloud &amp; Automation</span><span class="bar-value">78%</span></div>
+          <div class="bar"><div class="bar-fill" data-width="78"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Tech Stack ===== -->
+  <section id="tech" class="section tech">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-kicker reveal">Tech Stack</p>
+        <h2 class="section-title reveal">Tools I work with daily.</h2>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-badge reveal"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+        <div class="tech-badge reveal"><i class="devicon-react-original colored"></i><span>React</span></div>
+        <div class="tech-badge reveal"><i class="devicon-nodejs-plain colored"></i><span>Node.js</span></div>
+        <div class="tech-badge reveal"><i class="devicon-flutter-plain colored"></i><span>Flutter</span></div>
+        <div class="tech-badge reveal"><i class="devicon-python-plain colored"></i><span>Python</span></div>
+        <div class="tech-badge reveal"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+        <div class="tech-badge reveal"><i class="devicon-amazonwebservices-plain-wordmark colored"></i><span>AWS</span></div>
+        <div class="tech-badge reveal"><i class="devicon-git-plain colored"></i><span>Git</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section id="services" class="section services">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-kicker reveal">Services</p>
+        <h2 class="section-title reveal">What I can build for you.</h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span>
+          <h3>Web Development</h3>
+          <p>Responsive, modern websites and web applications built for performance and conversion.</p>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span>
+          <h3>Mobile App Development</h3>
+          <p>Cross-platform apps with native-like performance from a single codebase.</p>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></span>
+          <h3>Cloud Architecture &amp; API Integration</h3>
+          <p>Scalable backend systems and seamless third-party API integrations.</p>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></span>
+          <h3>Database Development &amp; Management</h3>
+          <p>Reliable, well-structured data systems that grow with your business.</p>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+          <h3>Workflow Automation</h3>
+          <p>OCR and NLP-powered process automation that eliminates manual busywork.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-kicker reveal">Featured Projects</p>
+        <h2 class="section-title reveal">Selected work.</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-thumb" style="background-image:url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80')">
+            <div class="project-overlay">
+              <a href="#contact" class="btn btn-sm btn-primary">View Code</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>ShopSphere E-Commerce</h3>
+            <p>Full-stack online store with cart, checkout, and secure payments.</p>
+            <div class="project-tags"><span>React</span><span>Node.js</span><span>MySQL</span><span>Stripe</span></div>
+            <a href="#contact" class="project-link">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-thumb" style="background-image:url('https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=900&q=80')">
+            <div class="project-overlay">
+              <a href="#contact" class="btn btn-sm btn-primary">View Code</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>FinTrack Mobile</h3>
+            <p>Cross-platform personal finance tracker with real-time sync.</p>
+            <div class="project-tags"><span>Flutter</span><span>REST API</span><span>Firebase</span></div>
+            <a href="#contact" class="project-link">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-thumb" style="background-image:url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80')">
+            <div class="project-overlay">
+              <a href="#contact" class="btn btn-sm btn-primary">View Code</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>CloudOps Dashboard</h3>
+            <p>Real-time infrastructure monitoring dashboard on AWS.</p>
+            <div class="project-tags"><span>AWS</span><span>React</span><span>Lambda</span><span>DynamoDB</span></div>
+            <a href="#contact" class="project-link">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-thumb" style="background-image:url('https://images.unsplash.com/photo-1512756290469-ec264b7fbf87?auto=format&fit=crop&w=900&q=80')">
+            <div class="project-overlay">
+              <a href="#contact" class="btn btn-sm btn-primary">View Code</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>DocuFlow OCR</h3>
+            <p>OCR and NLP document automation pipeline for invoice processing.</p>
+            <div class="project-tags"><span>Python</span><span>OCR</span><span>NLP</span><span>AWS</span></div>
+            <a href="#contact" class="project-link">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-kicker reveal">Contact</p>
+        <h2 class="section-title reveal">Let's build something great together.</h2>
+        <p class="section-sub reveal">Have a project in mind, or just want to say hi? I'd love to hear from you.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-form-wrap reveal">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+                <span class="field-error">Please enter your name.</span>
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                <span class="field-error">Please enter a valid email.</span>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+              <span class="field-error">Please write a message.</span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              Send Message
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-success" id="form-success">Thanks for reaching out! I'll get back to you soon.</p>
+          </form>
+        </div>
+
+        <div class="contact-info reveal">
+          <div class="contact-row">
+            <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:justinemarkgahi@gmail.com">justinemarkgahi@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div>
+              <strong>Location</strong>
+              <span>Cavinti, Calabarzon, Philippines</span>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+            <div>
+              <strong>Education</strong>
+              <span>Laguna State Polytechnic University (LSPU), Santa Cruz</span>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/gahi-justine-mark-r-16233a427" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4V9h4v1.5"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="mailto:justinemarkgahi@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+            <a href="#home" aria-label="Portfolio">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Justine Mark Gahi. Built with care.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
